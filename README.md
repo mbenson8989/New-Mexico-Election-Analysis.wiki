@@ -1,83 +1,90 @@
 # README: Start Here
 
-Welcome! If this is your first visit, this page is for you. It explains, in everyday language, what you're looking at, where the numbers come from and how to read them. No math background needed.
+> **\*2026 numbers are UNOFFICIAL.** They come from the New Mexico Secretary of State's results site, which labels them "Unofficial Results" (last updated 11/12/2026 11:07 AM MT). The State Canvassing Board approves the canvass on November 24, 2026. Numbers may change a little.
 
-> **\*2026 figures are unofficial.** The New Mexico Secretary of State's results site labels the November 3, 2026 general election "Unofficial Results." Those numbers have not been certified yet and could still change. Anything that uses them is marked with an asterisk (\*). The 2022 figures are the Secretary of State's "Official Results."
+Welcome. If you have never seen this wiki before, this page is for you. It explains what we did, where the numbers came from, and what they do and do not mean.
 
-## Where the numbers come from
+## 1. Where every number comes from
 
-Every number on this wiki comes straight from the **New Mexico Secretary of State's official website**. Nothing is estimated or filled in by hand. These are the reports used:
+Every vote count and every voter-registration count on these pages comes straight from the **New Mexico Secretary of State's official website**. We did not use polls. We did not use news reports. We did not use anyone's estimate. Population numbers come from the U.S. Census Bureau.
 
-- **Election results, Governor and Lieutenant Governor race, "County Level" export**: the 2022 General Election (Official Results) and the 2026 General Election (Unofficial Results\*), plus each county's own results page as a cross-check.
-- **Voter Turnout reports**: ballots cast in every county (and every precinct), for both elections, plus each county's turnout export as a cross-check.
-- **New Mexico Voter Registration Statistics, "Statewide by County"**: the reports **As of October 31, 2022** and **As of October 30, 2026**, the last reports before each election.
+The exact pages and files we used:
 
-One more source, used only to put the counties in order from largest to smallest: the U.S. Census Bureau's Vintage 2025 county population estimates. The full list of files, with web addresses and download times, is in `raw/MANIFEST.md` in the project folder.
+| What | Where it came from |
+|---|---|
+| 2022 governor votes, every county | [New Mexico SOS results site: 2022 General, Governor and Lieutenant Governor, "County Level" export](https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY&eid=2838) (listed on the [SOS 2022 election results page](https://www.sos.nm.gov/sos-archive/election-results-archive/2022-election-results/)) |
+| 2026 governor votes, every county (unofficial) | [New Mexico SOS results site: 2026 General](https://electionresults.sos.nm.gov/resultsSW.aspx?type=SW&map=CTY), last updated 11/12/2026 11:07 AM MT |
+| Ballots cast, every county, both years | [New Mexico SOS Voter Turnout page](https://electionresults.sos.nm.gov/VoterTurnoutDetails.aspx) and each county's turnout export |
+| Registered voters by party, as of Oct 31, 2022 | [New Mexico SOS: 2022 Voter Statistics Data, "Statewide by County"](https://www.sos.nm.gov/sos-archive/voter-statistics-data-archive/2022-voter-statistics-data/) |
+| Registered voters by party, as of Oct 30, 2026 | [New Mexico SOS: 2026 Voter Registration Data, "Statewide by County"](https://www.sos.nm.gov/voting-and-elections/data-and-maps/voter-registration-statistics/2026-voter-registration-data/) |
+| County population | [U.S. Census Bureau, 2025 county estimates](https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv) |
 
-## See the data for yourself
+We checked every number twice, in two separate ways, against these original files.
 
-You don't have to take anyone's word for it. Open **[New Mexico County Data (PDF)](https://raw.githubusercontent.com/mbenson8989/New-Mexico-Election-Analysis/main/New-Mexico-County-Data.pdf)** in the sidebar. It lists all 33 counties, largest first, with population, Democratic votes for governor, ballots cast, registered Democrats and total registered voters for 2022 and 2026\*, along with the shares and the surplus worked out from them. You can check any line against the Secretary of State's own reports.
+## 2. See the data yourself
 
-## This is a hypothesis, not a verdict
+You do not have to take our word for anything. The sidebar has a page called **[New Mexico County PDF Information](New-Mexico-County-PDF-Information)**. It links to a PDF with all 33 counties: Democratic registrations, Democratic votes for governor, and total ballots cast, 2022 next to 2026\*.
 
-Please read this part carefully. **What you'll find here is a hypothesis, not a finding of wrongdoing.**
+**[Open the New Mexico 33-County PDF](https://raw.githubusercontent.com/mbenson8989/New-Mexico-Election-Analysis/main/New_Mexico_33_County_Democratic_Registration_and_Vote_Change.pdf)**
 
-If election manipulation exists, it would not be one simple thing. It would be multifaceted, with several pieces working together. This analysis looks through just one lens: how the votes in each county line up with that county's voter registration. A gap between the two is a pattern worth a closer look. On its own it proves nothing, and it says nothing about who did what or why. It makes no claim of fraud or intent.
+Pick your own county. Check the numbers against the Secretary of State's website.
 
-## The story behind the numbers
+## 3. This is a hypothesis, not a settled fact
 
-Numbers make more sense with the story behind them. Morissa tells that story in her hypothesis write-up on Substack: **[read Morissa's write-up](https://moebenson.substack.com/p/the-election-equation-and-plan)**. You can find more of her writing on **[Morissa Benson's Substack](https://moebenson.substack.com/)**.
+Please read this part carefully.
 
-## What you're looking at, in plain terms
+We are **not** saying we have proven anything. We are asking a question.
 
-**Two shares for every county.** For each county and each election we look at:
+The idea is this. If election manipulation exists, it is probably not one trick. It would likely be many methods working together. Each one leaves its own kind of trace. This analysis looks at only one of them: the link between **who is registered** and **how people voted**. It is one lens, not the whole picture.
 
-1. **Democratic vote share**: the Democratic votes for governor, as a share of all ballots cast.
-2. **Democratic registration share (D)**: registered Democrats, as a share of all registered voters.
+A pattern in the numbers is not proof of why the pattern is there. Other things can explain it: the candidates, who showed up to vote, voters switching sides, and more. We show the pattern so that people can look closer.
 
-**The surplus (S)** is simply the first share minus the second, in percentage points. If a county's Democratic candidate drew a bigger share of the ballots than Democrats make up of the voter rolls, the surplus is positive.
+## 4. Morissa's write-up
 
-**Why it's called reverse-factoring.** We work backward from the result. We start with the votes that were counted, take out what registration alone would lead you to expect, and look at what's left over. That leftover is the **residual**: the part that registration doesn't account for. A residual is a distance from the trend line, not proof of anything.
+Morissa Benson explains the full hypothesis, in her own words, on her Substack. Start with this post:
 
-## New Mexico's surplus equation
+**[A pattern you can't unsee: What the paper trail shows](https://moebenson.substack.com/p/a-pattern-you-cant-unsee)**
 
-Morissa's locked form is the same for every state: **S = multiplier × (D/100) + offset**. Each state gets its own multiplier and offset, worked out from that state's counties only. For New Mexico, using all 33 counties:
+More of her writing is at [moebenson.substack.com](https://moebenson.substack.com/).
 
-- **2026\* (unofficial, the headline): S = −12.20 × (D/100) + 15.27**
-- **2022 (official, for reference): S = −6.67 × (D/100) + 2.92**
+## 5. What "reverse-factoring" means
 
-**An honest note: the fit is weak.** A measure called R² tells how well the line fits, where 1 would be a perfect fit. New Mexico's R² is **0.056\*** for 2026 and **0.017** for 2022, so registration share by itself predicts very little of the surplus here. On average a county sits **6.01 points\*** away from the line in 2026 (**6.47 points** in 2022). That average distance is the "average absolute residual."
+Think of a recipe. A recipe tells you how much of each ingredient goes in. "Reverse-factoring" works the other way. You look at the finished dish and ask what the recipe must have been.
 
-**One county worked through: Lea.** Lea's Democratic registration share in 2026 was 17.22%. Plug that into the 2026 equation and the line expects a surplus of +13.16\* points. Lea's actual surplus was +10.54\* points, so its residual is -2.62\* points: a bit below the line. (The line is computed with unrounded numbers, so working it by hand with the rounded ones can land a hair off in the last digit.) The details, plus a fill-in-the-blank template, are on the **[Locked New Mexico Formula](Locked-New-Mexico-Formula)** page.
+Here is how it works for one county.
 
-## Floor and ceiling counties
+1. **Look at who is registered.** Take the share of all registered voters who are Democrats. Call this **D**. If 30 out of 100 registered voters are Democrats, D is 30%.
+2. **Look at the vote.** Take the Democratic governor candidate's votes as a share of all ballots cast. Call this the vote share.
+3. **Find the surplus.** Subtract: vote share minus D. The leftover is the **surplus**, called **S**. It is measured in percentage points. If Democrats are 30% of registered voters but get 40% of the ballots, S is +10.
+4. **Find the usual pattern.** We draw the best straight line through all 33 New Mexico counties, with S on one side and D on the other. That line is the "usual" recipe. (In New Mexico the line is nearly flat: registration share tells you very little about the surplus.)
+5. **Run it backward.** For any county, we can ask: given its D, what S does the usual line expect? How far is the county's real S from that?
 
-It helps to look at both ends of the range. The **floor** is the county with the lowest Democratic share of ballots in 2022, and the **ceiling** is the county with the highest. In New Mexico the floor is **Lea** (14.99%) and the ceiling is **Taos** (76.08%). Every other county falls somewhere in between. See **[Floor and Ceiling Counties](Floor-and-Ceiling)**.
+The line is written like this:
 
-## The over-ballot check
+> **S = multiplier × (D ÷ 100) + offset**
 
-A simple common-sense test: in any county, Democratic plus Republican votes for governor should never be more than the number of ballots cast. We checked every county in both elections. **No county failed the check**: 0 county-years flagged in 2022 or 2026\*.
+- **S** is the surplus, in percentage points (Democratic vote share minus Democratic registration share).
+- **D** is the Democratic share of registered voters, in percent.
+- **multiplier** says how fast S climbs as D goes up.
+- **offset** is where the line starts when D is zero.
 
-## Checked twice, independently
+The multiplier and offset are not borrowed from any other state. We worked them out from New Mexico data only, for all 33 counties, once for 2022 and once for 2026\*. They are listed on the [Locked New Mexico Formula](Locked-New-Mexico-Formula) page. The step-by-step build, starting with one county, is on [Bottom-Up Reverse Math](Reverse-Math).
 
-Before anything is shared, every figure was rebuilt in **two separate verification passes**, each written on its own with no shared code, each going back to the raw Secretary of State files. One pass reads the statewide county export, the turnout page and the registration reports; the other reads a second set of Secretary of State files where they exist (each county's own results page and turnout export). Each pass compared **1170** values against the published table (pass 1: 0 mismatches; pass 2: 0 mismatches). The numbers on this page and in the PDF are also checked against both passes every time the wiki is rebuilt.
+**How we count:**
+- The vote share is the Democratic governor candidate's votes divided by **all ballots cast** in that county (the Secretary of State's turnout figure).
+- Registered voters means everyone on the Secretary of State's "Statewide by County" report for that date. New Mexico publishes registration by party, so D is the real share of registered Democrats.
+- Governor race only.
 
-## How Morissa worked it out
+## 6. How Morissa found these numbers
 
-Morissa isn't a mathematician. She sees patterns. Here is what she did:
+The method began in Nebraska. Morissa Benson built it while checking one small rural county, Cedar County, by hand ([Cedar County Audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)). She then carried the same arithmetic county by county across other states. For New Mexico she used only New Mexico numbers and followed the same steps for every one of the 33 counties. Nothing was skipped and no county was left out.
 
-1. She lined up the Secretary of State's numbers county by county.
-2. She graphed all the counties together and drew the line that fit them best.
-3. That line gives each state its own fitted numbers: a multiplier and an offset. No two states share them, and New Mexico's come from New Mexico's counties alone.
+## 7. Where to go next
 
-She used AI tools to help with the heavy lifting, and every result was checked against the raw Secretary of State files. This work began with her **[Cedar County Audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit)** in Nebraska.
+- [Home](Home): the full list of pages.
+- [Resources](Resources): ten shareable county graphics, a Guarantee Clause graphic, the Attorney General letter and the county clerk letters.
+- [Bottom-Up Reverse Math](Reverse-Math): the step-by-step build.
+- [Locked New Mexico Formula](Locked-New-Mexico-Formula): the equation.
+- [Floor and Ceiling Counties](Floor-and-Ceiling) and [Graphs](Graphs).
 
-## Where to go next
-
-- [Home](Home): the overview
-- [Cedar County Audit](https://github.com/mbenson8989/Nebraska-Election-Analysis-/wiki/Cedar-Audit): where it started
-- [Floor and Ceiling Counties](Floor-and-Ceiling): the counties at each end
-- [Bottom-Up Reverse Math](Reverse-Math): the step-by-step math
-- [Graphs](Graphs): the charts
-- [New Mexico County Data (PDF)](https://raw.githubusercontent.com/mbenson8989/New-Mexico-Election-Analysis/main/New-Mexico-County-Data.pdf): the data table
-- [Locked New Mexico Formula](Locked-New-Mexico-Formula): the equation and a fill-in-the-blank template
+*These pages measure a pattern. They make no claim about anyone's intent.*
